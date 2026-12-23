@@ -1,0 +1,14 @@
+{
+  "description": "32 mm straight-knurled control dial. Metres.",
+  "model": "dial",
+  "params": {
+    "diameter": 0.032,
+    "height": 0.014,
+    "edge_radius": 0.0012,
+    "chamfer": 0.0006,
+    "knurl_pitch": 0.0016,
+    "knurl_depth": 0.0004,
+    "dish": 0.0008,
+    "indicator": true
+  }
+}

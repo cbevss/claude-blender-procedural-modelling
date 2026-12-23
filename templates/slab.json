@@ -1,0 +1,14 @@
+{
+  "description": "Desk puck with curvature-continuous corners. Metres.",
+  "model": "slab",
+  "params": {
+    "width": 0.12,
+    "depth": 0.08,
+    "height": 0.012,
+    "corner_radius": 0.01,
+    "edge_radius": 0.002,
+    "exponent": 4.0,
+    "corner_segments": 16,
+    "edge_segments": 8
+  }
+}

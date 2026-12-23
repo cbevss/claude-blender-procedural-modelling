@@ -1,0 +1,20 @@
+{
+  "description": "Generic 14-inch class notebook. Metres; open_angle in degrees.",
+  "model": "laptop",
+  "params": {
+    "width": 0.312,
+    "depth": 0.221,
+    "base_height": 0.0105,
+    "lid_height": 0.0045,
+    "corner_radius": 0.011,
+    "edge_radius": 0.0014,
+    "open_angle": 105.0,
+    "lid_gap": 0.0004,
+    "well_depth": 0.0016,
+    "key_gap": 0.0028,
+    "bezel": 0.006,
+    "hinge_radius": 0.0026,
+    "corner_segments": 12,
+    "edge_segments": 4
+  }
+}

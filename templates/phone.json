@@ -1,0 +1,24 @@
+{
+  "description": "Generic 148 x 72 mm handset. All lengths in metres.",
+  "model": "phone",
+  "params": {
+    "width": 0.0716,
+    "length": 0.1476,
+    "depth": 0.0078,
+    "corner_radius": 0.0112,
+    "edge_radius": 0.0016,
+    "rail": 0.0006,
+    "bezel": 0.0022,
+    "glass_recess": 0.0006,
+    "glass_gap": 0.0001,
+    "exponent": 2.0,
+    "bump_size": 0.034,
+    "bump_height": 0.0016,
+    "button_protrusion": 0.0005,
+    "button_width": 0.0028,
+    "lenses": 2,
+    "ports": true,
+    "corner_segments": 16,
+    "edge_segments": 6
+  }
+}

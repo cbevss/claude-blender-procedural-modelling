@@ -1,0 +1,9 @@
+{
+  "description": "Hygiene thresholds for scripts/meshcheck.py --profile. Metres.",
+  "merge_distance": 1e-06,
+  "min_face_area": 1e-12,
+  "planar_tolerance": 1e-05,
+  "ngon_policy": "planar",
+  "allow_open": false,
+  "max_examples": 5
+}

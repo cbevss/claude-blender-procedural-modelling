@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Procedural model preset",
+  "type": "object",
+  "required": [
+    "model",
+    "params"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "type": "string"
+    },
+    "model": {
+      "enum": [
+        "buttons",
+        "dial",
+        "laptop",
+        "phone",
+        "slab"
+      ]
+    },
+    "params": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "model": {
+            "const": "buttons"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "params": {
+            "additionalProperties": false,
+            "properties": {
+              "radius": {
+                "type": "number"
+              },
+              "height": {
+                "type": "number"
+              },
+              "edge_radius": {
+                "type": "number"
+              },
+              "dish": {
+                "type": "number"
+              },
+              "pill_length": {
+                "type": "number"
+              },
+              "ring_width": {
+                "type": "number"
+              },
+              "clearance": {
+                "type": "number"
+              },
+              "spacing": {
+                "type": "number"
+              },
+              "segments": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "model": {
+            "const": "dial"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "params": {
+            "additionalProperties": false,
+            "properties": {
+              "diameter": {
+                "type": "number"
+              },
+              "height": {
+                "type": "number"
+              },
+              "edge_radius": {
+                "type": "number"
+              },
+              "chamfer": {
+                "type": "number"
+              },
+              "knurl_pitch": {
+                "type": "number"
+              },
+              "knurl_depth": {
+                "type": "number"
+              },
+              "dish": {
+                "type": "number"
+              },
+              "indicator": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "model": {
+            "const": "laptop"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "params": {
+            "additionalProperties": false,
+            "properties": {
+              "width": {
+                "type": "number"
+              },
+              "depth": {
+                "type": "number"
+              },
+              "base_height": {
+                "type": "number"
+              },
+              "lid_height": {
+                "type": "number"
+              },
+              "corner_radius": {
+                "type": "number"
+              },
+              "edge_radius": {
+                "type": "number"
+              },
+              "open_angle": {
+                "type": "number"
+              },
+              "lid_gap": {
+                "type": "number"
+              },
+              "well_depth": {
+                "type": "number"
+              },
+              "key_gap": {
+                "type": "number"
+              },
+              "bezel": {
+                "type": "number"
+              },
+              "corner_segments": {
+                "type": "integer"
+              },
+              "edge_segments": {
+                "type": "integer"
+              },
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "minItems": 1
+                }
+              },
+              "hinge_radius": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "model": {
+            "const": "phone"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "params": {
+            "additionalProperties": false,
+            "properties": {
+              "width": {
+                "type": "number"
+              },
+              "length": {
+                "type": "number"
+              },
+              "depth": {
+                "type": "number"
+              },
+              "corner_radius": {
+                "type": "number"
+              },
+              "edge_radius": {
+                "type": "number"
+              },
+              "rail": {
+                "type": "number"
+              },
+              "bezel": {
+                "type": "number"
+              },
+              "glass_recess": {
+                "type": "number"
+              },
+              "glass_gap": {
+                "type": "number"
+              },
+              "exponent": {
+                "type": "number"
+              },
+              "bump_size": {
+                "type": "number"
+              },
+              "bump_height": {
+                "type": "number"
+              },
+              "button_protrusion": {
+                "type": "number"
+              },
+              "button_width": {
+                "type": "number"
+              },
+              "lenses": {
+                "type": "integer"
+              },
+              "ports": {
+                "type": "boolean"
+              },
+              "corner_segments": {
+                "type": "integer"
+              },
+              "edge_segments": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "model": {
+            "const": "slab"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "params": {
+            "additionalProperties": false,
+            "properties": {
+              "width": {
+                "type": "number"
+              },
+              "depth": {
+                "type": "number"
+              },
+              "height": {
+                "type": "number"
+              },
+              "corner_radius": {
+                "type": "number"
+              },
+              "edge_radius": {
+                "type": "number"
+              },
+              "exponent": {
+                "type": "number"
+              },
+              "corner_segments": {
+                "type": "integer"
+              },
+              "edge_segments": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

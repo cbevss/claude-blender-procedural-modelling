@@ -1,0 +1,5 @@
+[
+  {"radius_mm": 10.0, "source_deg": 10.0, "view_deg": 22.5, "predicted_px": 40.3, "measured_px": 40.0, "error_percent": -0.7},
+  {"radius_mm": 10.0, "source_deg": 20.0, "view_deg": 22.5, "predicted_px": 80.5, "measured_px": 81.0, "error_percent": 0.6},
+  {"radius_mm": 5.0, "source_deg": 20.0, "view_deg": 45.0, "predicted_px": 61.6, "measured_px": 62.0, "error_percent": 0.6}
+]
